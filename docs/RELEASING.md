@@ -21,15 +21,12 @@ no API token anywhere: PyPI trusts this repository's workflow directly.
    `SERVER_VERSION` in `src/research_digest_mcp/mcp.py`, both places in
    `server.json`, and `CITATION.cff`. `tests/test_release.py` fails if they
    disagree.
-2. Move the CHANGELOG heading from "unreleased" to the date.
+2. Date the CHANGELOG heading, and `date-released` in `CITATION.cff`.
 3. Merge, then create the release on GitHub with tag `v<version>`
    (for example `v1.0.0`). The workflow does the rest.
 
 ## After the first upload
 
-- Switch the install lines in the README and `EXTRAS_INSTALL` in `config.py`
-  from the `git+https://` form to `pip install research-digest-mcp` and
-  `uvx research-digest-mcp mcp`.
 - List it in the MCP Registry: install `mcp-publisher`, then
   `mcp-publisher login github` and `mcp-publisher publish` from the repo root.
   The registry checks that the PyPI description contains the `mcp-name` line

@@ -27,7 +27,7 @@ from your library instead of from the open web.
 About two minutes, most of it the first fetch.
 
 ```bash
-pip install git+https://github.com/dneish2/research-digest-mcp
+pip install research-digest-mcp
 research-digest fetch      # pulls a few hundred recent papers into ~/.research-digest
 research-digest search "agent evaluation"
 ```
@@ -43,8 +43,8 @@ Ask it "what's in my research library about evaluation?". Other clients
 [Connect it to your agent](#connect-it-to-your-agent).
 
 **On Linux**, if pip says `externally-managed-environment`, use
-`pipx install git+https://github.com/dneish2/research-digest-mcp` or
-`uv tool install git+https://github.com/dneish2/research-digest-mcp` instead,
+`pipx install research-digest-mcp` or
+`uv tool install research-digest-mcp` instead,
 and `python3` wherever this page says `python`. **On Windows**, if
 `research-digest` is "not recognized", see [Troubleshooting](#troubleshooting).
 
@@ -95,7 +95,7 @@ library is not touched.
 ## Install options
 
 ```bash
-pip install git+https://github.com/dneish2/research-digest-mcp
+pip install research-digest-mcp
 ```
 
 That gives you search, saved papers, trends and the web interface with no
@@ -103,14 +103,14 @@ third-party packages. Similarity search ("find papers like this one") needs
 numpy and scikit-learn:
 
 ```bash
-pip install "research-digest-mcp[embeddings] @ git+https://github.com/dneish2/research-digest-mcp"
+pip install "research-digest-mcp[embeddings]"
 ```
 
 To try it without installing anything, [uv](https://docs.astral.sh/uv/) runs it
-straight from GitHub:
+in one line:
 
 ```bash
-uvx --from git+https://github.com/dneish2/research-digest-mcp research-digest fetch
+uvx research-digest-mcp fetch
 ```
 
 `doctor` exits 0 when everything is green, 1 when it is usable with warnings,
