@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # The core has no dependencies, so the pinned workflow actions are the only
+  # thing that goes stale. One grouped pull request a month.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

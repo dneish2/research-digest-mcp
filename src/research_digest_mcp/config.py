@@ -267,11 +267,8 @@ def save_state(state: dict) -> None:
         pass          # bookkeeping we cannot persist is not worth failing a fetch over
 
 
-#: The similarity extra, as a command that works. The package is not on PyPI,
-#: so the bare 'pip install research-digest-mcp[embeddings]' every message used
-#: to print fails for anyone who copies it.
-EXTRAS_INSTALL = ('pip install "research-digest-mcp[embeddings] @ '
-                  'git+https://github.com/dneish2/research-digest-mcp"')
+#: The similarity extra, as a command to copy. Every message prints this one.
+EXTRAS_INSTALL = 'pip install "research-digest-mcp[embeddings]"'
 
 
 def embed_hint(action: str = "include them in similarity search") -> str:
